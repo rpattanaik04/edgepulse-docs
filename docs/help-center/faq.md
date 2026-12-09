@@ -1,8 +1,12 @@
+---
+topic_type: reference
+---
+
 # Frequently asked questions
 
-Last updated: 2026-11-21
+This topic answers the questions that evaluators, operators, administrators and developers ask most often.
 
-**Audience:** Evaluators, operators, administrators and developers.
+Find your question under the matching group. Each answer links to the topic with more detail.
 
 ## About the project
 
@@ -18,7 +22,7 @@ No. The demo stores data in memory, has one set of credentials and has no rate l
 
 ### How do I get an access token?
 
-Send your client ID and secret to `POST /api/v1/auth/token`. The demo credentials are `demo-client` and `demo-secret`. See the [Authentication guide](../api/authentication.md).
+Send your client ID and secret to `POST /api/v1/auth/token`. The demo credentials are `demo-client` and `demo-secret`. See the [Authentication guide](../api/authentication/index.md).
 
 ### How long does a token last?
 
@@ -34,7 +38,7 @@ No. The limit is fixed in the demo.
 
 ### Which protocols does a device use?
 
-A device record has one of three protocol values: MQTT, OPCUA or MODBUS. The API accepts readings over REST. To use MQTT, follow the [MQTT integration guide](../integration/mqtt.md).
+A device record has one of three protocol values: MQTT, OPCUA or MODBUS. The API accepts readings over REST. To use MQTT, follow the [MQTT integration guide](../integration/mqtt/index.md).
 
 ## Hosting
 
@@ -50,7 +54,7 @@ The demo keeps data in memory. A restart returns it to the original demo set.
 
 ### How are these documents built?
 
-The documents are Markdown files in a Git repository. MkDocs builds the site, and GitHub Actions publishes it. See the [Docs-as-Code pipeline](../contributing/pipeline.md).
+The documents are Markdown files in a Git repository. MkDocs builds the site, and GitHub Actions publishes it. See the [Docs-as-Code pipeline](../contributing/pipeline/index.md).
 
 ### Is there a DITA version?
 

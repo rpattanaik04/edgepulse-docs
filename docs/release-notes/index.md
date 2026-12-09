@@ -1,11 +1,15 @@
+---
+topic_type: reference
+---
+
 # Release notes
 
-Last updated: 2026-11-21
+This topic lists what changed in each EdgePulse version.
+
+Versions are in reverse chronological order. Version 1.2.0 is the current version.
 
 !!! note "Fictional history"
     EdgePulse is a fictional product. The dates and the history of versions 1.0.0 and 1.1.0 are invented for this portfolio. Version 1.2.0 matches the demo API in this repository.
-
-**Audience:** Developers, administrators and operators.
 
 ## 1.2.0 — 2026-11-02
 
@@ -17,7 +21,7 @@ Last updated: 2026-11-21
 ### Changes that need your action
 
 !!! warning "Breaking change"
-    Error responses changed from `{"detail": "..."}` to the `error` object. If your code reads `detail`, update it. See the [Upgrade guide](../migration/upgrade-1.1-to-1.2.md).
+    Error responses changed from `{"detail": "..."}` to the `error` object. If your code reads `detail`, update it. See the [Upgrade guide](../migration/upgrade-1.1-to-1.2/index.md).
 
 ### Improvements
 
@@ -59,5 +63,5 @@ Last updated: 2026-11-21
 
 ## Related information
 
-- [Upgrade guide: 1.1 to 1.2](../migration/upgrade-1.1-to-1.2.md)
+- [Upgrade guide: 1.1 to 1.2](../migration/upgrade-1.1-to-1.2/index.md)
 - [API reference](../api/reference.md)

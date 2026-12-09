@@ -29,18 +29,26 @@ EdgePulse is a **fictional** industrial IoT (IIoT) edge monitoring platform. Thi
 | [Installation guide](docs/installation/index.md) | Administrators, developers | Published | 2026-11-20 |
 | [Dashboard user guide](docs/user-guide/index.md) | Operators | Published | 2026-11-20 |
 | [Administrator guide](docs/admin-guide/index.md) | Administrators | Published | 2026-11-20 |
-| [API authentication guide](docs/api/authentication.md) | Developers | Published | 2026-11-20 |
+| [API authentication guide](docs/api/authentication/index.md) | Developers | Published | 2026-11-20 |
 | [API reference](docs/api/reference.md), with tested JSON examples | Developers | Published | 2026-11-20 |
 | [Developer guide with tutorials](docs/developer-guide/index.md) | Developers | Published | 2026-11-20 |
 | [OpenAPI specification](docs/api/openapi.yaml) | Developers | Published | 2026-11-20 |
-| [Documentation style guide](docs/contributing/style-guide.md) | Writers, contributors | Published | 2026-11-19 |
-| [MQTT integration guide](docs/integration/mqtt.md), with a tested bridge script | Developers | Published | 2026-11-21 |
+| [Documentation style guide](docs/contributing/style-guide/index.md) | Writers, contributors | Published | 2026-11-19 |
+| [MQTT integration guide](docs/integration/mqtt/index.md), with a tested bridge script | Developers | Published | 2026-11-21 |
 | [Troubleshooting guide](docs/troubleshooting/index.md), with a decision tree | Developers, support | Published | 2026-11-21 |
 | [FAQ](docs/help-center/faq.md) and [glossary](docs/help-center/glossary.md) | All | Published | 2026-11-21 |
 | [Release notes](docs/release-notes/index.md) (fictional history) | All | Published | 2026-11-21 |
-| [Upgrade guide, 1.1 to 1.2](docs/migration/upgrade-1.1-to-1.2.md) | Developers | Published | 2026-11-21 |
-| [Contribution guide](docs/contributing/index.md) and [Docs-as-Code pipeline](docs/contributing/pipeline.md) | Writers, engineers | Published | 2026-11-21 |
+| [Upgrade guide, 1.1 to 1.2](docs/migration/upgrade-1.1-to-1.2/index.md) | Developers | Published | 2026-11-21 |
+| [Contribution guide](docs/contributing/index.md) and [Docs-as-Code pipeline](docs/contributing/pipeline/index.md) | Writers, engineers | Published | 2026-11-21 |
 | [DITA XML sample](docs/dita-sample/index.md), with HTML output | Structured authoring reviewers | Published | 2026-11-21 |
+
+## Topic structure
+
+Every guide is a set of topic files. Each topic is a task (how), a concept (why) or a reference (what), and each guide has a wrapper topic (`index.md`) that lists its topics. See the [style guide](docs/contributing/style-guide/topic-types-reference.md).
+
+## PDF versions
+
+PDF copies of all 18 guides (one PDF per guide) are in the [`pdf/`](pdf/) folder. Each PDF is generated from the published pages with `scripts/build_pdfs.js`.
 
 ## Repository structure
 

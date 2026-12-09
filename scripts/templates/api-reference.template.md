@@ -1,9 +1,5 @@
 # EdgePulse API reference
 
-- **Audience:** Developers and integrators who call the EdgePulse REST API.
-- **Document type:** API reference
-- **Applies to:** EdgePulse API {{API_VERSION}}
-- **Last updated:** {{TESTED_ON}}
 - **Tested on:** {{TESTED_ON}}, against a running instance of the API
 
 !!! note "Every JSON example on this page is real output"
@@ -400,4 +396,4 @@ The raw JSON responses are stored in the repository folder [`docs/api/examples/`
 
 - [Product overview](../overview/index.md)
 - [OpenAPI specification (YAML)](openapi.yaml)
-- [Documentation style guide](../contributing/style-guide.md)
+- [Documentation style guide](../contributing/style-guide/index.md)

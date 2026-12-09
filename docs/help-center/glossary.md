@@ -1,6 +1,14 @@
+---
+topic_type: reference
+---
+
 # Glossary
 
-Last updated: 2026-11-21
+This glossary defines the terms that the EdgePulse documentation uses.
+
+Terms are in alphabetical order.
+
+## Terms
 
 | Term | Definition |
 |---|---|

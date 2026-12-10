@@ -1,0 +1,224 @@
+site_name: EdgePulse Documentation
+site_description: Documentation set for EdgePulse, a fictional IIoT edge device monitoring platform.
+site_author: Rakesh Pattanaik
+site_url: https://rpattanaik04.github.io/edgepulse-docs/
+repo_url: https://github.com/rpattanaik04/edgepulse-docs
+repo_name: rpattanaik04/edgepulse-docs
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+plugins:
+  - search
+
+validation:
+  links:
+    not_found: warn
+    unrecognized_links: warn
+  anchors: warn
+
+nav:
+  - Home: index.md
+  - Product:
+      - EdgePulse product overview:
+          - EdgePulse product overview: overview/index.md
+          - About EdgePulse: overview/about-edgepulse-concept.md
+          - EdgePulse terms and statuses: overview/key-terms-reference.md
+          - Supported protocols: overview/supported-protocols-reference.md
+          - What is real and what is fictional: overview/real-and-fictional-reference.md
+  - Get started:
+      - Quick start:
+          - Quick start: quick-start/index.md
+          - About the quick start: quick-start/quick-start-concept.md
+          - Quick start requirements: quick-start/requirements-reference.md
+          - Start the API: quick-start/start-api-task.md
+          - Sign in to the dashboard: quick-start/sign-in-dashboard-task.md
+          - Call the API: quick-start/call-api-task.md
+          - Raise an alert: quick-start/raise-alert-task.md
+          - Acknowledge the alert: quick-start/acknowledge-alert-task.md
+          - Troubleshooting the quick start: quick-start/troubleshooting-reference.md
+          - Tips: quick-start/tips-reference.md
+      - Installation guide:
+          - Installation guide: installation/index.md
+          - About the installation: installation/installation-concept.md
+          - Installation requirements: installation/requirements-reference.md
+          - Install the demo API: installation/install-task.md
+          - Start the server: installation/start-server-task.md
+          - Verify the installation: installation/verify-installation-task.md
+          - Stop the server: installation/stop-server-task.md
+          - Uninstall the demo API: installation/uninstall-task.md
+          - Startup options: installation/startup-options-reference.md
+          - Troubleshooting the installation: installation/troubleshooting-reference.md
+  - Guides:
+      - Dashboard user guide:
+          - Dashboard user guide: user-guide/index.md
+          - About the dashboard: user-guide/dashboard-concept.md
+          - About alerts: user-guide/alerts-concept.md
+          - Before you use the dashboard: user-guide/prerequisites-reference.md
+          - Dashboard terms: user-guide/dashboard-terms-reference.md
+          - Alert severity levels: user-guide/alert-severity-reference.md
+          - Sign in: user-guide/sign-in-task.md
+          - Read the overview: user-guide/read-overview-task.md
+          - Find a device: user-guide/find-device-task.md
+          - Review a device and its readings: user-guide/review-device-task.md
+          - Respond to an alert: user-guide/respond-to-alert-task.md
+          - Sign out: user-guide/sign-out-task.md
+          - Troubleshooting the dashboard: user-guide/troubleshooting-reference.md
+          - Best practices for operators: user-guide/best-practices-reference.md
+      - Administrator guide:
+          - Administrator guide: admin-guide/index.md
+          - About administering EdgePulse: admin-guide/administration-concept.md
+          - About the device life cycle: admin-guide/device-lifecycle-concept.md
+          - Before you administer EdgePulse: admin-guide/prerequisites-reference.md
+          - Configuration settings: admin-guide/configuration-reference.md
+          - Fixed behavior: admin-guide/fixed-behavior-reference.md
+          - Change the API credentials: admin-guide/change-credentials-task.md
+          - Register a device: admin-guide/register-device-task.md
+          - Change a device status: admin-guide/change-device-status-task.md
+          - Delete a device: admin-guide/delete-device-task.md
+          - Check the health of the service: admin-guide/check-health-task.md
+          - Reset the demo data: admin-guide/reset-demo-data-task.md
+          - Security best practices: admin-guide/security-best-practices-reference.md
+          - Limitations of the demo installation: admin-guide/limitations-reference.md
+          - Troubleshooting administration: admin-guide/troubleshooting-reference.md
+  - API:
+      - API authentication guide:
+          - API authentication guide: api/authentication/index.md
+          - About API authentication: api/authentication/authentication-concept.md
+          - Authentication terms: api/authentication/authentication-terms-reference.md
+          - Authentication requirements: api/authentication/requirements-reference.md
+          - Get a token with curl: api/authentication/get-token-curl-task.md
+          - Use the token: api/authentication/use-token-task.md
+          - Get a token in Swagger UI: api/authentication/get-token-swagger-ui-task.md
+          - Get a token in Python: api/authentication/get-token-python-task.md
+          - Get a token in JavaScript: api/authentication/get-token-javascript-task.md
+          - Handle an expired token: api/authentication/handle-expired-token-task.md
+          - Authentication errors: api/authentication/authentication-errors-reference.md
+          - Authentication best practices: api/authentication/best-practices-reference.md
+          - Troubleshooting authentication: api/authentication/troubleshooting-reference.md
+      - API reference: api/reference.md
+      - Developer guide:
+          - Developer guide: developer-guide/index.md
+          - About the developer guide: developer-guide/developer-guide-concept.md
+          - Developer guide requirements: developer-guide/requirements-reference.md
+          - API concepts for developers: developer-guide/api-concepts-reference.md
+          - The reusable Python client: developer-guide/reusable-client-reference.md
+          - Find devices and alerts that need attention: developer-guide/find-problem-devices-task.md
+          - Simulate a device that raises an alert: developer-guide/simulate-device-task.md
+          - Page through devices in JavaScript: developer-guide/page-devices-javascript-task.md
+          - Handle API errors: developer-guide/handle-errors-task.md
+          - Troubleshooting the examples: developer-guide/troubleshooting-reference.md
+          - Developer best practices: developer-guide/best-practices-reference.md
+  - Help center:
+      - FAQ: help-center/faq.md
+      - Glossary: help-center/glossary.md
+      - Troubleshooting guide:
+          - Troubleshooting guide: troubleshooting/index.md
+          - About EdgePulse errors: troubleshooting/errors-concept.md
+          - Find the cause of an API error: troubleshooting/error-decision-tree-reference.md
+          - API errors: troubleshooting/api-errors-reference.md
+          - Server and setup problems: troubleshooting/server-setup-problems-reference.md
+          - Collect information for support: troubleshooting/collect-support-information-task.md
+          - Troubleshooting best practices: troubleshooting/best-practices-reference.md
+  - Releases:
+      - Release notes: release-notes/index.md
+      - "Upgrade guide: 1.1 to 1.2":
+          - "Upgrade guide: 1.1 to 1.2": migration/upgrade-1.1-to-1.2/index.md
+          - About the 1.2 upgrade: migration/upgrade-1.1-to-1.2/upgrade-concept.md
+          - Changes in 1.2: migration/upgrade-1.1-to-1.2/changes-reference.md
+          - Update your client for 1.2: migration/upgrade-1.1-to-1.2/update-client-task.md
+          - Troubleshooting the upgrade: migration/upgrade-1.1-to-1.2/troubleshooting-reference.md
+          - Upgrade best practices: migration/upgrade-1.1-to-1.2/best-practices-reference.md
+  - Integration:
+      - MQTT integration guide:
+          - MQTT integration guide: integration/mqtt/index.md
+          - About the MQTT integration: integration/mqtt/mqtt-integration-concept.md
+          - MQTT integration requirements: integration/mqtt/requirements-reference.md
+          - MQTT message format: integration/mqtt/message-format-reference.md
+          - Run the MQTT bridge: integration/mqtt/run-bridge-task.md
+          - The bridge script: integration/mqtt/bridge-script-reference.md
+          - Troubleshooting the MQTT bridge: integration/mqtt/troubleshooting-reference.md
+          - MQTT best practices and limitations: integration/mqtt/best-practices-reference.md
+  - Structured authoring:
+      - DITA structured authoring sample:
+          - DITA structured authoring sample: dita-sample/index.md
+          - About the DITA sample: dita-sample/dita-sample-concept.md
+          - DITA sample requirements: dita-sample/requirements-reference.md
+          - DITA sample files: dita-sample/source-files-reference.md
+          - Build HTML with DITA-OT: dita-sample/build-html-task.md
+          - Open the files in an XML editor: dita-sample/open-xml-editor-task.md
+          - Validate from the command line: dita-sample/validate-command-line-task.md
+          - DITA sample expected results: dita-sample/expected-results-reference.md
+          - Troubleshooting the DITA sample: dita-sample/troubleshooting-reference.md
+  - Contributing:
+      - Contribution guide:
+          - Contribution guide: contributing/index.md
+          - About contributing: contributing/contribution-concept.md
+          - Contribution requirements: contributing/contribution-requirements-reference.md
+          - Contribute a change: contributing/contribute-change-task.md
+          - Review checklist: contributing/review-checklist-reference.md
+          - Report a problem: contributing/report-problem-task.md
+          - Contribution best practices: contributing/contribution-best-practices-reference.md
+      - Docs-as-Code pipeline:
+          - Docs-as-Code pipeline: contributing/pipeline/index.md
+          - About Docs-as-Code: contributing/pipeline/docs-as-code-concept.md
+          - Pipeline requirements: contributing/pipeline/requirements-reference.md
+          - Pipeline checks: contributing/pipeline/pipeline-checks-reference.md
+          - Build the site locally: contributing/pipeline/build-site-locally-task.md
+          - Run the checks locally: contributing/pipeline/run-checks-locally-task.md
+          - Regenerate the API reference: contributing/pipeline/regenerate-api-reference-task.md
+          - Update a diagram: contributing/pipeline/update-diagram-task.md
+          - Generate the PDF versions: contributing/pipeline/generate-pdfs-task.md
+          - Publish for the first time: contributing/pipeline/publish-first-time-task.md
+          - Troubleshooting the pipeline: contributing/pipeline/troubleshooting-reference.md
+          - Pipeline best practices: contributing/pipeline/best-practices-reference.md
+      - Documentation style guide:
+          - Documentation style guide: contributing/style-guide/index.md
+          - Writing principles: contributing/style-guide/principles-concept.md
+          - Topic types and structure: contributing/style-guide/topic-types-reference.md
+          - Language and tone: contributing/style-guide/language-tone-reference.md
+          - Headings and procedures: contributing/style-guide/headings-procedures-reference.md
+          - Formatting conventions: contributing/style-guide/formatting-reference.md
+          - API documentation rules: contributing/style-guide/api-documentation-reference.md
+          - Images and diagrams: contributing/style-guide/images-diagrams-reference.md
+          - Terminology: contributing/style-guide/terminology-reference.md
+          - Versions and dates: contributing/style-guide/versions-dates-reference.md
+          - Style guide review checklist: contributing/style-guide/review-checklist-reference.md
